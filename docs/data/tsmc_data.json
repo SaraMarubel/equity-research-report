@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T22:52:56.609867+00:00",
+  "generated_at": "2026-12-02T21:44:47.867804+00:00",
   "ticker": "TSM",
   "currency": "USD",
-  "price": 378.32,
-  "market_cap": 1962146529280,
+  "price": 370.61,
+  "market_cap": 1922158690304,
   "fifty_two_week_high": 487.47,
   "fifty_two_week_low": 275.08,
-  "trailing_pe": 24.51847,
-  "forward_pe": 16.156963,
+  "trailing_pe": 23.192116,
+  "forward_pe": 15.827691,
   "beta_yf": 1.233,
-  "dividend_yield_pct": 1.03,
+  "dividend_yield_pct": 1.0,
   "payout_ratio_pct": 24.5,
   "gross_margin_pct": 65.8,
   "operating_margin_pct": 58.0,
@@ -28,14 +28,10 @@
   "financial_currency": "TWD",
   "total_cash_local": 4016968302592,
   "total_debt_local": 1069741834240,
-  "change_1d_pct": 3.54,
-  "change_ytd_pct": 19.3,
-  "change_1y_pct": 32.9,
+  "change_1d_pct": -2.04,
+  "change_ytd_pct": 16.87,
+  "change_1y_pct": 28.23,
   "history": [
-    {
-      "date": "2021-12-02",
-      "close": 112.34
-    },
     {
       "date": "2021-12-03",
       "close": 110.15
@@ -3054,7 +3050,7 @@
     },
     {
       "date": "2024-12-04",
-      "close": 195.86
+      "close": 195.85
     },
     {
       "date": "2024-12-05",
@@ -5047,81 +5043,85 @@
     {
       "date": "2026-12-01",
       "close": 378.32
+    },
+    {
+      "date": "2026-12-02",
+      "close": 370.61
     }
   ],
-  "volatility_pct": 46.13,
-  "sharpe_ratio": 0.76,
+  "volatility_pct": 46.17,
+  "sharpe_ratio": 0.68,
   "max_drawdown_5y_pct": -56.47,
   "beta_vs_sp500": 2.35,
   "correlation_vs_sp500": 0.76,
   "beta_vs_soxx": 0.73,
   "correlation_vs_soxx": 0.84,
-  "risk_free_rate_pct": 4.21,
+  "risk_free_rate_pct": 4.22,
   "peers": {
     "INTC": {
       "label": "Intel",
       "currency": "USD",
-      "price": 62.54,
-      "market_cap": 332400099328,
+      "price": 60.5,
+      "market_cap": 321557495808,
       "trailing_pe": null,
-      "forward_pe": 34.97196,
+      "forward_pe": 33.8312,
       "gross_margin_pct": 40.2,
       "operating_margin_pct": 10.3,
       "revenue_growth_yoy_pct": 20.9,
       "beta_yf": 2.426,
-      "change_1y_pct": 56.31
+      "change_1y_pct": 39.18
     },
     "005930.KS": {
       "label": "Samsung Electronics",
       "currency": "KRW",
-      "price": 193200.0,
-      "market_cap": 1258104368922624,
+      "price": 195500.0,
+      "market_cap": 1273081725190144,
       "trailing_pe": null,
-      "forward_pe": 2.508173,
+      "forward_pe": 2.5380323,
       "gross_margin_pct": 64.0,
       "operating_margin_pct": 46.1,
       "revenue_growth_yoy_pct": 126.9,
       "beta_yf": 1.576,
-      "change_1y_pct": 96.95
+      "change_1y_pct": 111.49
     },
     "GFS": {
       "label": "GlobalFoundries",
       "currency": "USD",
-      "price": 40.49,
-      "market_cap": 22571102208,
-      "trailing_pe": 115.68572,
-      "forward_pe": 15.623493,
+      "price": 39.83,
+      "market_cap": 22203185152,
+      "trailing_pe": 107.64865,
+      "forward_pe": 15.368826,
       "gross_margin_pct": 28.5,
       "operating_margin_pct": 11.7,
       "revenue_growth_yoy_pct": 12.5,
       "beta_yf": 1.849,
-      "change_1y_pct": 13.29
+      "change_1y_pct": 7.7
     },
     "UMC": {
       "label": "UMC",
       "currency": "USD",
-      "price": 14.62,
-      "market_cap": 36663947264,
-      "trailing_pe": 13.792454,
-      "forward_pe": 16.251125,
+      "price": 13.96,
+      "market_cap": 35008802816,
+      "trailing_pe": 13.169812,
+      "forward_pe": 15.51749,
       "gross_margin_pct": 31.7,
       "operating_margin_pct": 21.5,
       "revenue_growth_yoy_pct": 25.6,
       "beta_yf": 1.832,
-      "change_1y_pct": 97.57
+      "change_1y_pct": 82.59
     },
     "ASML": {
       "label": "ASML (equipment)",
       "currency": "USD",
-      "price": 1332.5,
-      "market_cap": 513569128448,
-      "trailing_pe": 32.22491,
-      "forward_pe": 20.829073,
+      "price": 1311.45,
+      "market_cap": 505456066560,
+      "trailing_pe": 32.26993,
+      "forward_pe": 20.685562,
       "gross_margin_pct": 54.3,
       "operating_margin_pct": 38.6,
       "revenue_growth_yoy_pct": 55.2,
       "beta_yf": 1.333,
-      "change_1y_pct": 23.22
+      "change_1y_pct": 19.0
     }
   },
   "peer_correlations": {
