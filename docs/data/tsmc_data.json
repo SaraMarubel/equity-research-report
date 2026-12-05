@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:21:32.161738+00:00",
+  "generated_at": "2026-12-05T08:05:27.402583+00:00",
   "ticker": "TSM",
   "currency": "USD",
   "price": 358.41,
@@ -9,7 +9,7 @@
   "trailing_pe": 23.228127,
   "forward_pe": 15.306664,
   "beta_yf": 1.236,
-  "dividend_yield_pct": 1.0,
+  "dividend_yield_pct": 1.05,
   "payout_ratio_pct": 24.5,
   "gross_margin_pct": 65.8,
   "operating_margin_pct": 58.0,
