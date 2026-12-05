@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:05:27.402583+00:00",
+  "generated_at": "2026-12-05T17:19:14.903422+00:00",
   "ticker": "TSM",
   "currency": "USD",
   "price": 358.41,
@@ -3046,7 +3046,7 @@
     },
     {
       "date": "2024-12-04",
-      "close": 195.86
+      "close": 195.85
     },
     {
       "date": "2024-12-05",
@@ -5120,7 +5120,7 @@
       "price": 1323.35,
       "market_cap": 510042537984,
       "trailing_pe": 32.562744,
-      "forward_pe": 20.873262,
+      "forward_pe": 20.672735,
       "gross_margin_pct": 54.3,
       "operating_margin_pct": 38.6,
       "revenue_growth_yoy_pct": 55.2,
