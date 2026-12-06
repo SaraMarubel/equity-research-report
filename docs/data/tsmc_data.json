@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:47:37.425969+00:00",
+  "generated_at": "2026-12-06T13:44:19.160159+00:00",
   "ticker": "TSM",
   "currency": "USD",
   "price": 358.41,
@@ -5105,7 +5105,7 @@
       "label": "UMC",
       "currency": "USD",
       "price": 13.84,
-      "market_cap": 34707869696,
+      "market_cap": 34782859264,
       "trailing_pe": 13.056604,
       "forward_pe": 15.384103,
       "gross_margin_pct": 31.7,
