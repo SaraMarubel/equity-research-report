@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T08:37:58.174749+00:00",
+  "generated_at": "2026-12-08T02:21:15.444249+00:00",
   "ticker": "TSM",
   "currency": "USD",
-  "price": 358.41,
-  "market_cap": 1858883813376,
+  "price": 340.8,
+  "market_cap": 1767549960192,
   "fifty_two_week_high": 487.47,
   "fifty_two_week_low": 275.08,
-  "trailing_pe": 23.228127,
-  "forward_pe": 15.306664,
+  "trailing_pe": 22.086843,
+  "forward_pe": 14.554591,
   "beta_yf": 1.236,
   "dividend_yield_pct": 1.05,
   "payout_ratio_pct": 24.5,
@@ -32,14 +32,6 @@
   "change_ytd_pct": 13.02,
   "change_1y_pct": 23.65,
   "history": [
-    {
-      "date": "2021-12-06",
-      "close": 109.98
-    },
-    {
-      "date": "2021-12-07",
-      "close": 112.91
-    },
     {
       "date": "2021-12-08",
       "close": 112.43
@@ -3046,7 +3038,7 @@
     },
     {
       "date": "2024-12-04",
-      "close": 195.86
+      "close": 195.85
     },
     {
       "date": "2024-12-05",
@@ -5060,15 +5052,15 @@
   "correlation_vs_sp500": 0.77,
   "beta_vs_soxx": 0.72,
   "correlation_vs_soxx": 0.85,
-  "risk_free_rate_pct": 4.22,
+  "risk_free_rate_pct": 4.23,
   "peers": {
     "INTC": {
       "label": "Intel",
       "currency": "USD",
-      "price": 58.51,
-      "market_cap": 310980640768,
+      "price": 55.64,
+      "market_cap": 295726579712,
       "trailing_pe": null,
-      "forward_pe": 32.718407,
+      "forward_pe": 31.113522,
       "gross_margin_pct": 40.2,
       "operating_margin_pct": 10.3,
       "revenue_growth_yoy_pct": 20.9,
@@ -5078,23 +5070,23 @@
     "005930.KS": {
       "label": "Samsung Electronics",
       "currency": "KRW",
-      "price": 185500.0,
-      "market_cap": 1207962504790016,
+      "price": 184200.0,
+      "market_cap": 1199496990031872,
       "trailing_pe": null,
-      "forward_pe": 2.4149299,
+      "forward_pe": 2.3980057,
       "gross_margin_pct": 64.0,
       "operating_margin_pct": 46.1,
       "revenue_growth_yoy_pct": 126.9,
       "beta_yf": 1.617,
-      "change_1y_pct": 85.05
+      "change_1y_pct": 82.51
     },
     "GFS": {
       "label": "GlobalFoundries",
       "currency": "USD",
-      "price": 38.59,
-      "market_cap": 21511948288,
-      "trailing_pe": 110.25715,
-      "forward_pe": 14.890358,
+      "price": 36.39,
+      "market_cap": 20285560832,
+      "trailing_pe": 103.97143,
+      "forward_pe": 14.041465,
       "gross_margin_pct": 28.5,
       "operating_margin_pct": 11.7,
       "revenue_growth_yoy_pct": 12.5,
@@ -5104,10 +5096,10 @@
     "UMC": {
       "label": "UMC",
       "currency": "USD",
-      "price": 13.84,
-      "market_cap": 34782859264,
-      "trailing_pe": 13.056604,
-      "forward_pe": 15.384103,
+      "price": 13.27,
+      "market_cap": 33350330368,
+      "trailing_pe": 12.518869,
+      "forward_pe": 14.750509,
       "gross_margin_pct": 31.7,
       "operating_margin_pct": 21.5,
       "revenue_growth_yoy_pct": 25.6,
@@ -5117,10 +5109,10 @@
     "ASML": {
       "label": "ASML (equipment)",
       "currency": "USD",
-      "price": 1323.35,
-      "market_cap": 510042537984,
-      "trailing_pe": 32.562744,
-      "forward_pe": 20.672735,
+      "price": 1333.57,
+      "market_cap": 513981513728,
+      "trailing_pe": 32.81422,
+      "forward_pe": 20.832386,
       "gross_margin_pct": 54.3,
       "operating_margin_pct": 38.6,
       "revenue_growth_yoy_pct": 55.2,
