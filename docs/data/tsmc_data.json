@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T21:15:44.152501+00:00",
+  "generated_at": "2026-12-17T06:12:08.693663+00:00",
   "ticker": "TSM",
   "currency": "USD",
   "price": 333.4,
   "market_cap": 1729170112512,
   "fifty_two_week_high": 487.47,
   "fifty_two_week_low": 275.08,
-  "trailing_pe": 21.992085,
+  "trailing_pe": 21.607258,
   "forward_pe": 14.232943,
   "beta_yf": 1.236,
-  "dividend_yield_pct": 1.25,
+  "dividend_yield_pct": 1.21,
   "payout_ratio_pct": 24.5,
   "gross_margin_pct": 65.8,
   "operating_margin_pct": 58.0,
@@ -250,7 +250,7 @@
     },
     {
       "date": "2022-03-08",
-      "close": 92.4
+      "close": 92.41
     },
     {
       "date": "2022-03-09",
@@ -1690,7 +1690,7 @@
     },
     {
       "date": "2023-08-14",
-      "close": 88.68
+      "close": 88.69
     },
     {
       "date": "2023-08-15",
@@ -5074,15 +5074,15 @@
     "005930.KS": {
       "label": "Samsung Electronics",
       "currency": "KRW",
-      "price": 174000.0,
-      "market_cap": 1133075320799232,
+      "price": 178300.0,
+      "market_cap": 1161076628520960,
       "trailing_pe": null,
-      "forward_pe": 2.3078978,
+      "forward_pe": 2.364932,
       "gross_margin_pct": 64.0,
       "operating_margin_pct": 46.1,
       "revenue_growth_yoy_pct": 126.9,
       "beta_yf": 1.617,
-      "change_1y_pct": 67.54
+      "change_1y_pct": 66.99
     },
     "GFS": {
       "label": "GlobalFoundries",
@@ -5126,7 +5126,7 @@
   },
   "peer_correlations": {
     "INTC": 0.62,
-    "005930.KS": 0.27,
+    "005930.KS": 0.28,
     "GFS": 0.58,
     "UMC": 0.59,
     "ASML": 0.78
