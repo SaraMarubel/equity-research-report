@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T20:38:39.786948+00:00",
+  "generated_at": "2026-12-19T05:29:28.258679+00:00",
   "ticker": "TSM",
   "currency": "USD",
-  "price": 356.093,
-  "market_cap": 1846866608128,
+  "price": 355.06,
+  "market_cap": 1841509040128,
   "fifty_two_week_high": 487.47,
   "fifty_two_week_low": 286.38,
-  "trailing_pe": 23.077963,
-  "forward_pe": 15.201714,
+  "trailing_pe": 23.146023,
+  "forward_pe": 15.157615,
   "beta_yf": 1.236,
   "dividend_yield_pct": 1.13,
   "payout_ratio_pct": 24.5,
@@ -28,9 +28,9 @@
   "financial_currency": "TWD",
   "total_cash_local": 4016968302592,
   "total_debt_local": 1069741834240,
-  "change_1d_pct": -0.27,
-  "change_ytd_pct": 12.64,
-  "change_1y_pct": 26.46,
+  "change_1d_pct": -0.56,
+  "change_ytd_pct": 12.31,
+  "change_1y_pct": 26.09,
   "history": [
     {
       "date": "2021-12-20",
@@ -826,7 +826,7 @@
     },
     {
       "date": "2022-10-04",
-      "close": 68.34
+      "close": 68.35
     },
     {
       "date": "2022-10-05",
@@ -1354,7 +1354,7 @@
     },
     {
       "date": "2023-04-14",
-      "close": 82.74
+      "close": 82.75
     },
     {
       "date": "2023-04-17",
@@ -1686,7 +1686,7 @@
     },
     {
       "date": "2023-08-14",
-      "close": 88.69
+      "close": 88.68
     },
     {
       "date": "2023-08-15",
@@ -3758,7 +3758,7 @@
     },
     {
       "date": "2025-09-08",
-      "close": 243.07
+      "close": 243.08
     },
     {
       "date": "2025-09-09",
@@ -5050,13 +5050,13 @@
     },
     {
       "date": "2026-12-18",
-      "close": 356.09
+      "close": 355.06
     }
   ],
   "volatility_pct": 47.32,
   "sharpe_ratio": 0.64,
   "max_drawdown_5y_pct": -56.47,
-  "beta_vs_sp500": 2.31,
+  "beta_vs_sp500": 2.3,
   "correlation_vs_sp500": 0.77,
   "beta_vs_soxx": 0.72,
   "correlation_vs_soxx": 0.85,
@@ -5065,15 +5065,15 @@
     "INTC": {
       "label": "Intel",
       "currency": "USD",
-      "price": 58.25,
-      "market_cap": 309598748672,
+      "price": 58.8,
+      "market_cap": 312521981952,
       "trailing_pe": null,
-      "forward_pe": 32.517555,
+      "forward_pe": 32.82459,
       "gross_margin_pct": 40.2,
       "operating_margin_pct": 10.3,
       "revenue_growth_yoy_pct": 20.9,
       "beta_yf": 2.437,
-      "change_1y_pct": 60.61
+      "change_1y_pct": 62.07
     },
     "005930.KS": {
       "label": "Samsung Electronics",
@@ -5086,46 +5086,46 @@
       "operating_margin_pct": 46.1,
       "revenue_growth_yoy_pct": 126.9,
       "beta_yf": 1.617,
-      "change_1y_pct": 67.64
+      "change_1y_pct": 68.49
     },
     "GFS": {
       "label": "GlobalFoundries",
       "currency": "USD",
-      "price": 39.97,
-      "market_cap": 22281228288,
-      "trailing_pe": 114.200005,
-      "forward_pe": 15.431242,
+      "price": 40.12,
+      "market_cap": 22364844032,
+      "trailing_pe": 114.62857,
+      "forward_pe": 15.489151,
       "gross_margin_pct": 28.5,
       "operating_margin_pct": 11.7,
       "revenue_growth_yoy_pct": 12.5,
       "beta_yf": 1.855,
-      "change_1y_pct": 10.94
+      "change_1y_pct": 11.36
     },
     "UMC": {
       "label": "UMC",
       "currency": "USD",
-      "price": 13.325,
-      "market_cap": 33488553984,
-      "trailing_pe": 12.45327,
-      "forward_pe": 14.811645,
+      "price": 13.38,
+      "market_cap": 33626781696,
+      "trailing_pe": 12.504672,
+      "forward_pe": 14.872781,
       "gross_margin_pct": 31.7,
       "operating_margin_pct": 21.5,
       "revenue_growth_yoy_pct": 25.6,
       "beta_yf": 1.857,
-      "change_1y_pct": 68.02
+      "change_1y_pct": 68.72
     },
     "ASML": {
       "label": "ASML (equipment)",
       "currency": "USD",
-      "price": 1435.2501,
-      "market_cap": 553170829312,
-      "trailing_pe": 35.420784,
-      "forward_pe": 22.420786,
+      "price": 1434.43,
+      "market_cap": 552854749184,
+      "trailing_pe": 35.400543,
+      "forward_pe": 22.407974,
       "gross_margin_pct": 54.3,
       "operating_margin_pct": 38.6,
       "revenue_growth_yoy_pct": 55.2,
       "beta_yf": 1.367,
-      "change_1y_pct": 39.35
+      "change_1y_pct": 39.27
     }
   },
   "peer_correlations": {
