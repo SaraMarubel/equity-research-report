@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T19:28:44.114123+00:00",
+  "generated_at": "2026-12-23T00:35:08.531666+00:00",
   "ticker": "TSM",
   "currency": "USD",
-  "price": 345.715,
-  "market_cap": 1793041498112,
+  "price": 347.09,
+  "market_cap": 1800172863488,
   "fifty_two_week_high": 487.47,
   "fifty_two_week_low": 292.2,
-  "trailing_pe": 22.405378,
-  "forward_pe": 14.758674,
+  "trailing_pe": 22.49449,
+  "forward_pe": 14.817373,
   "beta_yf": 1.236,
   "dividend_yield_pct": 1.13,
   "payout_ratio_pct": 24.5,
@@ -28,14 +28,10 @@
   "financial_currency": "TWD",
   "total_cash_local": 4016968302592,
   "total_debt_local": 1069741834240,
-  "change_1d_pct": -3.44,
-  "change_ytd_pct": 9.36,
-  "change_1y_pct": 19.18,
+  "change_1d_pct": -3.06,
+  "change_ytd_pct": 9.79,
+  "change_1y_pct": 19.65,
   "history": [
-    {
-      "date": "2021-12-22",
-      "close": 112.09
-    },
     {
       "date": "2021-12-23",
       "close": 111.51
@@ -2282,7 +2278,7 @@
     },
     {
       "date": "2024-03-20",
-      "close": 132.14
+      "close": 132.13
     },
     {
       "date": "2024-03-21",
@@ -5050,13 +5046,13 @@
     },
     {
       "date": "2026-12-22",
-      "close": 345.71
+      "close": 347.09
     }
   ],
-  "volatility_pct": 47.42,
+  "volatility_pct": 47.39,
   "sharpe_ratio": 0.52,
   "max_drawdown_5y_pct": -56.47,
-  "beta_vs_sp500": 2.31,
+  "beta_vs_sp500": 2.3,
   "correlation_vs_sp500": 0.77,
   "beta_vs_soxx": 0.72,
   "correlation_vs_soxx": 0.85,
@@ -5065,67 +5061,67 @@
     "INTC": {
       "label": "Intel",
       "currency": "USD",
-      "price": 56.635,
-      "market_cap": 301015007232,
+      "price": 56.87,
+      "market_cap": 302264025088,
       "trailing_pe": null,
-      "forward_pe": 31.568941,
+      "forward_pe": 31.699934,
       "gross_margin_pct": 40.2,
       "operating_margin_pct": 10.3,
       "revenue_growth_yoy_pct": 20.9,
       "beta_yf": 2.437,
-      "change_1y_pct": 55.72
+      "change_1y_pct": 56.37
     },
     "005930.KS": {
       "label": "Samsung Electronics",
       "currency": "KRW",
-      "price": 178900.0,
-      "market_cap": 1164983840800768,
+      "price": 184000.0,
+      "market_cap": 1198194675417088,
       "trailing_pe": null,
-      "forward_pe": 2.3781612,
+      "forward_pe": 2.4459567,
       "gross_margin_pct": 64.0,
       "operating_margin_pct": 46.1,
       "revenue_growth_yoy_pct": 126.9,
       "beta_yf": 1.617,
-      "change_1y_pct": 76.24
+      "change_1y_pct": 73.28
     },
     "GFS": {
       "label": "GlobalFoundries",
       "currency": "USD",
-      "price": 37.91,
-      "market_cap": 21132881920,
-      "trailing_pe": 108.314285,
-      "forward_pe": 14.635936,
+      "price": 37.72,
+      "market_cap": 21026967552,
+      "trailing_pe": 107.77143,
+      "forward_pe": 14.562583,
       "gross_margin_pct": 28.5,
       "operating_margin_pct": 11.7,
       "revenue_growth_yoy_pct": 12.5,
       "beta_yf": 1.855,
-      "change_1y_pct": 4.5
+      "change_1y_pct": 3.98
     },
     "UMC": {
       "label": "UMC",
       "currency": "USD",
-      "price": 12.725,
-      "market_cap": 31980627968,
-      "trailing_pe": 11.892523,
-      "forward_pe": 14.144704,
+      "price": 12.76,
+      "market_cap": 32068591616,
+      "trailing_pe": 11.925233,
+      "forward_pe": 14.183609,
       "gross_margin_pct": 31.7,
       "operating_margin_pct": 21.5,
       "revenue_growth_yoy_pct": 25.6,
       "beta_yf": 1.857,
-      "change_1y_pct": 59.27
+      "change_1y_pct": 59.71
     },
     "ASML": {
       "label": "ASML (equipment)",
       "currency": "USD",
-      "price": 1345.99,
-      "market_cap": 518768394240,
-      "trailing_pe": 33.217915,
-      "forward_pe": 21.026407,
+      "price": 1350.0,
+      "market_cap": 520313929728,
+      "trailing_pe": 33.31688,
+      "forward_pe": 21.089048,
       "gross_margin_pct": 54.3,
       "operating_margin_pct": 38.6,
       "revenue_growth_yoy_pct": 55.2,
       "beta_yf": 1.367,
-      "change_1y_pct": 28.12
+      "change_1y_pct": 28.51
     }
   },
   "peer_correlations": {
