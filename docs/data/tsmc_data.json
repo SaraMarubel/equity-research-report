@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:40:01.948008+00:00",
+  "generated_at": "2026-12-25T18:51:57.823114+00:00",
   "ticker": "TSM",
   "currency": "USD",
   "price": 348.11,
@@ -1338,7 +1338,7 @@
     },
     {
       "date": "2023-04-14",
-      "close": 82.74
+      "close": 82.75
     },
     {
       "date": "2023-04-17",
@@ -1670,7 +1670,7 @@
     },
     {
       "date": "2023-08-14",
-      "close": 88.68
+      "close": 88.69
     },
     {
       "date": "2023-08-15",
@@ -5119,7 +5119,7 @@
       "currency": "USD",
       "price": 1344.54,
       "market_cap": 518209568768,
-      "trailing_pe": 33.454594,
+      "trailing_pe": 33.084156,
       "forward_pe": 20.987112,
       "gross_margin_pct": 54.3,
       "operating_margin_pct": 38.6,
