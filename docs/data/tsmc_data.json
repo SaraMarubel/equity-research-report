@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:48:30.588116+00:00",
+  "generated_at": "2026-12-28T07:01:14.204597+00:00",
   "ticker": "TSM",
   "currency": "USD",
   "price": 348.11,
@@ -1026,7 +1026,7 @@
     },
     {
       "date": "2022-12-20",
-      "close": 71.38
+      "close": 71.39
     },
     {
       "date": "2022-12-21",
@@ -1670,7 +1670,7 @@
     },
     {
       "date": "2023-08-14",
-      "close": 88.69
+      "close": 88.68
     },
     {
       "date": "2023-08-15",
@@ -2274,7 +2274,7 @@
     },
     {
       "date": "2024-03-20",
-      "close": 132.13
+      "close": 132.14
     },
     {
       "date": "2024-03-21",
@@ -2498,7 +2498,7 @@
     },
     {
       "date": "2024-06-10",
-      "close": 162.48
+      "close": 162.49
     },
     {
       "date": "2024-06-11",
@@ -5078,15 +5078,15 @@
     "005930.KS": {
       "label": "Samsung Electronics",
       "currency": "KRW",
-      "price": 183700.0,
-      "market_cap": 1196241002168320,
+      "price": 178700.0,
+      "market_cap": 1163681391968256,
       "trailing_pe": null,
-      "forward_pe": 2.4419687,
+      "forward_pe": 2.3755026,
       "gross_margin_pct": 64.0,
       "operating_margin_pct": 46.1,
       "revenue_growth_yoy_pct": 126.9,
       "beta_yf": 1.617,
-      "change_1y_pct": 79.76
+      "change_1y_pct": 78.27
     },
     "GFS": {
       "label": "GlobalFoundries",
