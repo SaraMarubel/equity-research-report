@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:58:50.290214+00:00",
+  "generated_at": "2027-01-01T22:20:59.486697+00:00",
   "ticker": "TSM",
   "currency": "USD",
   "price": 339.09,
@@ -18,10 +18,10 @@
   "revenue_growth_yoy_pct": 50.9,
   "earnings_growth_yoy_pct": 68.7,
   "shares_outstanding": 5186472994,
-  "analyst_target_mean": 592.09296,
-  "analyst_recommendation": "none",
-  "analyst_count": 20,
-  "recommendation_mean": null,
+  "analyst_target_mean": 596.93994,
+  "analyst_recommendation": "strong_buy",
+  "analyst_count": 19,
+  "recommendation_mean": 1.4,
   "short_ratio_days": 1.87,
   "held_pct_institutions": 15.43,
   "held_pct_insiders": 0.022,
@@ -1006,7 +1006,7 @@
     },
     {
       "date": "2022-12-20",
-      "close": 71.39
+      "close": 71.38
     },
     {
       "date": "2022-12-21",
@@ -1142,7 +1142,7 @@
     },
     {
       "date": "2023-02-09",
-      "close": 91.28
+      "close": 91.27
     },
     {
       "date": "2023-02-10",
@@ -1650,7 +1650,7 @@
     },
     {
       "date": "2023-08-14",
-      "close": 88.69
+      "close": 88.68
     },
     {
       "date": "2023-08-15",
